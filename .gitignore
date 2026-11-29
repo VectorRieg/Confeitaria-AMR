@@ -1,0 +1,24 @@
+config/banco.properties
+
+# Arquivos gerados pelo Maven
+target/
+
+# NetBeans
+nbproject/private/
+nbbuild/
+nbdist/
+nbactions.xml
+nb-configuration.xml
+
+# IntelliJ / Eclipse / VS Code
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# Logs e sistema operacional
+*.log
+.DS_Store
+Thumbs.db

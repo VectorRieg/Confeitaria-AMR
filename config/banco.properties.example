@@ -1,0 +1,4 @@
+banco.servidor=localhost:3306
+banco.nome=amr
+banco.usuario=root
+banco.senha=1234
