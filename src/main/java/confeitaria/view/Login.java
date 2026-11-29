@@ -130,7 +130,7 @@ public class Login extends javax.swing.JFrame
             //admin vai para a tela de clientes e cliente só ve o cardapio
             if (UsuarioController.souAdmin()) 
             {
-                new Clientes().setVisible(true);
+                new Graficos().setVisible(true);
             } 
             else 
             {

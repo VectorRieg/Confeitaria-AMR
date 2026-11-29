@@ -119,7 +119,7 @@ public class Clientes extends javax.swing.JFrame
         btnProdutos.setText("Produtos");
         btnProdutos.addActionListener(this::btnProdutosActionPerformed);
 
-        btnGraficos.setText("Graficos");
+        btnGraficos.setText("Dashboard");
         btnGraficos.addActionListener(this::btnGraficosActionPerformed);
 
         btnAuditoria.setText("Auditoria");
@@ -203,9 +203,9 @@ public class Clientes extends javax.swing.JFrame
                             .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING, false)
                                 .addComponent(txtBusca, javax.swing.GroupLayout.Alignment.LEADING)
                                 .addGroup(javax.swing.GroupLayout.Alignment.LEADING, layout.createSequentialGroup()
-                                    .addComponent(btnProdutos)
-                                    .addGap(18, 18, 18)
                                     .addComponent(btnGraficos)
+                                    .addGap(18, 18, 18)
+                                    .addComponent(btnProdutos)
                                     .addGap(18, 18, 18)
                                     .addComponent(btnAuditoria)
                                     .addGap(18, 18, 18)
@@ -284,10 +284,10 @@ public class Clientes extends javax.swing.JFrame
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                     .addComponent(btnBuscar)
                     .addComponent(btnProdutos)
-                    .addComponent(btnGraficos)
                     .addComponent(btnAuditoria)
                     .addComponent(btnSair)
-                    .addComponent(btnPedidos))
+                    .addComponent(btnPedidos)
+                    .addComponent(btnGraficos))
                 .addGap(18, 18, 18)
                 .addComponent(jSeparator1, javax.swing.GroupLayout.PREFERRED_SIZE, 14, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
